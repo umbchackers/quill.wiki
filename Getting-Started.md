@@ -1,4 +1,4 @@
-# Setting up your development environment
+# Setting up Your Development Environment
 ## Database Setup
 We'll start by getting setup with an instance of MongoDB; there are a few ways to create a database instance for use with Quill. As listed below you can either host the database locally or using an web service that provides MongodDB instances online. Either will work, the choice is up the the preference of the developer; just make sure that however you set it up, you get a [connection string](https://docs.mongodb.com/manual/reference/connection-string/) that you can configure in Quill.
 ### Local instance
