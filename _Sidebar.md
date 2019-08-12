@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/umbchackers/quill/wiki)
   - [Development Process](https://github.com/umbchackers/quill/wiki/Development-Process)
     - [Getting Started](https://github.com/umbchackers/quill/wiki/Setting-up-your-development-environment)
     - [Build & Deploy](https://github.com/umbchackers/quill/wiki/Build-and-Deploy)
