@@ -1,7 +1,4 @@
 # Setting up your development environment
-
-***
-
 ## Database Setup
 We'll start by getting setup with an instance of MongoDB; there are a few ways to create a database instance for use with Quill. As listed below you can either host the database locally or using an web service that provides MongodDB instances online. Either will work, the choice is up the the preference of the developer; just make sure that however you set it up, you get a [connection string](https://docs.mongodb.com/manual/reference/connection-string/) that you can configure in Quill.
 ### Local instance
@@ -19,6 +16,7 @@ Because there is infrequent need for database management in Quill, it can be eas
 #### MongoDB Atlas
 MongoDB Atlas is an example of such a service, information on how to setup a cluster and get its connection string can be found [here](https://docs.atlas.mongodb.com/getting-started/)
 For more information about Quill's database design and MongoDB, see the [Database Page](https://github.com/umbchackers/quill/wiki) of the [Project Architecture](https://github.com/umbchackers/quill/wiki) section of this wiki.
+***
 ## Installing and configuring
 Install the necessary dependencies:
 ```
