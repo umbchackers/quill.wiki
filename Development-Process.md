@@ -1,1 +1,1 @@
-Here you can find information about the development life-cycle of Quill. This includes information about setting up your own local instance of Quill on your computer. You can also find information about how to run the development instance of Quill or build and deploy it to Heroku.
+Here you can find information about the development life-cycle of Quill. This includes information about setting up your own local instance of Quill on your computer as well as about how to run the development instance of Quill or build and deploy it to Heroku.
