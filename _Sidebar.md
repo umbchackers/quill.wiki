@@ -1,6 +1,6 @@
 - [Home](https://github.com/umbchackers/quill/wiki)
   - [Development Process](https://github.com/umbchackers/quill/wiki/Development-Process)
-    - [Getting Started](https://github.com/umbchackers/quill/wiki/Setting-up-your-development-environment)
+    - [Getting Started](https://github.com/umbchackers/quill/wiki/Getting-Started)
     - [Build & Deploy](https://github.com/umbchackers/quill/wiki/Build-and-Deploy)
   - [Project Frameworks](https://github.com/umbchackers/quill/wiki/Project-Frameworks)
   - [Project Architecture](https://github.com/umbchackers/quill/wiki/Project-Architecture)
