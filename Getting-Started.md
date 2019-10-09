@@ -8,6 +8,14 @@ Ideally, you should run MongoDB as a daemon with a secure configuration (with mo
 mkdir db
 mongod --dbpath db --bind_ip 127.0.0.1 --nohttpinterface
 ```
+
+### MacOS
+Ensure `nvm` is installed, and run `nvm use {Node Version}` based on the node version specified in the `.env` file
+Install Necessary Dependancies with
+`npm install`
+You may need to install additional dependancies depending on the results of the previous command.
+Update `.env` with the mongodb connection string and other necessary changes.
+
 #### Windows
 Information about setting up an instance of MongoDB on a Windows machine can be found [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/)
 
